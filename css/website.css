@@ -1,0 +1,201 @@
+body {
+      font-family: Arial, sans-serif;
+      background-color: #ffffff;
+    }
+
+    .navbar {
+      background-color: #ffb6c1;
+    }
+
+    .kursus {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('../Gambar kursus.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 90vh;
+      color: rgb(255, 255, 255);
+      display: flex;
+      align-items: center;
+      text-align: center;
+    }
+
+    .kursus h1 {
+      font-size: 60px;
+      font-weight: bold;
+    }
+
+    .section-title {
+      color: #fa69ff;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+
+    .card {
+      border: none;
+      border-radius: 20px;
+      transition: 0.3s;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card i {
+      font-size: 45px;
+      color: #ff7abd;
+    }
+
+    .gallery img {
+
+      border-radius: 15px;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .contact {
+      background-color: #ffe4ec;
+      border-radius: 20px;
+      padding: 40px;
+    }
+
+    footer {
+      background-color: #ffb6c1;
+      color: rgb(255, 255, 255);
+      padding: 15px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    .button-group{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.btn-custom{
+  background-color: #f9b4dc;
+  color: rgb(255, 67, 236);
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-custom:hover{
+  background-color: #e85ea5;
+  transform: translateY(-3px);
+}
+
+/*class keriahen*/
+
+    .gallery img {
+
+      border-radius: 15px;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .contact {
+      background-color: #ffe4ec;
+      border-radius: 20px;
+      padding: 40px;
+    }
+
+    footer {
+      background-color: #ffb6c1;
+      color: rgb(255, 255, 255);
+      padding: 15px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+.timeline-section{
+    padding:60px 20px;
+}
+
+.timeline-section h2{
+    text-align:center;
+    color:#c58ae6;
+    margin-bottom:50px;
+}
+
+.timeline{
+    position:relative;
+    max-width:1000px;
+    margin:auto;
+}
+
+/* Garis tengah */
+.timeline::after{
+    content:'';
+    position:absolute;
+    width:4px;
+    background:#ff7abd;
+    top:0;
+    bottom:0;
+    left:50%;
+    transform: translateX(-50%);
+}
+
+/* Kotak */
+.timeline-item{
+    position:relative;
+    width:50%;
+    padding:20px 40px;
+    box-sizing: border-box;
+}
+
+/* Bulatan */
+.timeline-item::after{
+    content:'';
+    position:absolute;
+    width:20px;
+    height:20px;
+    background:#ff7abd;
+    border-radius:50%;
+    top:30px;
+}
+
+/* Kiri */
+.left{
+    left:0;
+    padding-right: 80px;
+}
+
+.left::after{
+    right: -12px;
+}
+
+/* Kanan */
+.right{
+    left:50%;
+    padding-left: 80px;
+}
+.right::after{
+    left: -12px;
+}
+
+
+.timeline-item{
+  background: #fff0f7;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+
+}
+
+.right::after{
+    left:-10px;
+}
+
+/* Isi */
+.timeline-item{
+    background:#fff0f7;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
